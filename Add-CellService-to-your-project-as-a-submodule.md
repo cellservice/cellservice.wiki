@@ -6,7 +6,7 @@
 
     cd <project_root>
     mkdir -p libraries
-    git submodule add https://github.com/datagiraffe/cellservice.git libraries/cellservice
+    git submodule add -b master https://github.com/datagiraffe/cellservice.git libraries/cellservice
     git submodule update --init --recursive
 
 2) Edit settings.grade, so that it looks something like this: (if your app is called 'app')
