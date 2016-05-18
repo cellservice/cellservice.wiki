@@ -29,7 +29,7 @@ This listener informs you about the events and corresponding primary key id in t
         }
 
         @Override
-        public void onLocationUpdateInserted(LocationUpdate locationUpdate, int primaryKey) {
+        public void onLocationUpdateInserted(LocationUpdate update, int primaryKey) {
             // Do something
         }
 
@@ -45,3 +45,7 @@ This listener informs you about the events and corresponding primary key id in t
     };
 
     GeoDatabaseHelper.getInstance(getApplicationContext()).addListener(databaseListener);
+
+When you are done listening, remove the listener:
+
+    GeoDatabaseHelper.getInstance(getApplicationContext()).removeListener(databaseListener);
